@@ -1,0 +1,13 @@
+ICON MODE — QUICK GITHUB UPLOAD
+
+1. Unzip ICON_MODE_Final_Ready_To_Upload.zip.
+2. Open the extracted folder and select every file INSIDE it (not the folder itself).
+3. Go to github.com/theiconmode/theiconmode.github.io (after creating the organization/repository).
+4. Add file > Upload files; drag all selected files onto the page.
+5. Commit changes to main.
+6. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+7. Visit https://theiconmode.github.io/ after GitHub Pages finishes publishing.
+8. Check home logo, thumbnails, story pages, YouTube/Spotify buttons, and mobile navigation.
+
+YouTube: https://www.youtube.com/@TheIconMode
+Spotify: https://open.spotify.com/user/31sq3x4ndm3m7xb2bh2nuevnr5ea
